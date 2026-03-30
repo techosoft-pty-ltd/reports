@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sumac Report — Techosoft</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { height: 100%; overflow: hidden; font-family: system-ui, sans-serif; }
+    iframe { width: 100%; height: 100vh; border: none; display: block; }
+    .err { display: none; text-align: center; padding: 60px 20px; color: #333; }
+    .err h2 { margin-bottom: 10px; }
+    .err a { color: #E8620A; }
+  </style>
+</head>
+<body>
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbzLwFyFSaEWyKhaLeigkmxmiuhPZwK8x7RzcbDdO54fiMSsaYdngfu9WRvtvtRuaJ5_/exec"
+    allow="scripts"
+    sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
+    onload="this.dataset.loaded='1'">
+  </iframe>
+
+  <div class="err" id="err">
+    <h2>⚠️ Report Loading Issue</h2>
+    <p>
+      If the report doesn't load,
+      <a href="https://script.google.com/macros/s/AKfycbzLwFyFSaEWyKhaLeigkmxmiuhPZwK8x7RzcbDdO54fiMSsaYdngfu9WRvtvtRuaJ5_/exec" target="_blank" rel="noopener noreferrer">click here to open directly</a>.
+    </p>
+  </div>
+
+  <script>
+    setTimeout(function () {
+      var f = document.querySelector('iframe');
+      if (!f.dataset.loaded) {
+        document.getElementById('err').style.display = 'block';
+      }
+    }, 10000);
+  </script>
+</body>
+</html>
